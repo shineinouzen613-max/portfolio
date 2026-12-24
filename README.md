@@ -4,7 +4,7 @@ Personal portfolio of Cosmic Shrestha, a web developer, designer and content cre
 
 Live site: https://cosmic-shrestha.vercel.app/
 
-> Status: this repo currently holds the homepage component and portrait only. The rest of the project (`package.json`, `lib/`, `components/ui/`, other pages) still needs to be added before `npm install` and `npm run dev` will work.
+> Status: this repo has the config files (`package.json`, `tsconfig.json`, `next.config.ts` and others), `lib/utils.ts`, the homepage component and the portrait. Still missing: `lib/site.ts`, `lib/resume.ts`, `app/` (all pages and styles), `components/ui/cosmic-hero`, the other components, and the images, resume PDF and video in `public/`. The site will not build until they are added.
 
 ## What's on it
 
