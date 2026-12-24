@@ -1,7 +1,7 @@
 'use client'
 
-import Elias from '@/components/ui/elias-author-hero'
-import type { EliasProps } from '@/components/ui/elias-author-hero'
+import CosmicHero from '@/components/ui/elias-author-hero'
+import type { EliasProps as CosmicHeroProps } from '@/components/ui/elias-author-hero'
 
 /**
  * Cosmic Shrestha: homepage hero. The fonts (Inter 900, Figtree, IBM Plex Mono, Latin subsets) and the
@@ -40,14 +40,14 @@ const FONT_CSS = `@font-face {
 
 // Your photo: put a transparent PNG cut-out (cropped at the waist) in the "public" folder as portrait.png,
 // then set PORTRAIT below. Until then the page shows without a photo.
-const PORTRAIT: EliasProps['portrait'] = { src: '/portrait.webp', width: 869, height: 1159, alt: 'Cosmic Shrestha, looking away in a black jacket and white t-shirt' }
+const PORTRAIT: CosmicHeroProps['portrait'] = { src: '/portrait.webp', width: 869, height: 1159, alt: 'Cosmic Shrestha, looking away in a black jacket and white t-shirt' }
 
 import { SITE } from '@/lib/site'
 
 const EMAIL = SITE.email
 
 // The cards on the right: your projects
-const PROJECTS: NonNullable< EliasProps['books'] > = [
+const PROJECTS: NonNullable< CosmicHeroProps['books'] > = [
   {
     label: 'Featured project',
     title: 'Nova AI Assistant',
@@ -98,7 +98,7 @@ export default function CosmicHome() {
   return (
     <>
       <style>{FONT_CSS}</style>
-      <Elias
+      <CosmicHero
         brand={{ name: 'Cosmic', href: '/' }}
         navLinks={{
           left: [
