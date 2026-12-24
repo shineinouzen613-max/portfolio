@@ -31,7 +31,7 @@ Then open http://localhost:3000.
 
 ## Where to edit content
 
-- Hero text, projects and the note to myself: `components/elias-demo.tsx`
+- Hero text, projects and the note to myself: `components/cosmic-home.tsx`
 - Name, roles and social links: `lib/site.ts`
 - Portrait: `public/portrait.webp`
 

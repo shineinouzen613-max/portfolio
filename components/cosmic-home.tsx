@@ -4,7 +4,7 @@ import Elias from '@/components/ui/elias-author-hero'
 import type { EliasProps } from '@/components/ui/elias-author-hero'
 
 /**
- * Elias demo: the original author hero. The fonts (Inter 900, Figtree, IBM Plex Mono, Latin subsets) and the
+ * Cosmic Shrestha: homepage hero. The fonts (Inter 900, Figtree, IBM Plex Mono, Latin subsets) and the
  * portrait are embedded so the preview needs no network access.
  * Requires: motion, lucide-react
  */
@@ -94,7 +94,7 @@ const PROJECTS: NonNullable< EliasProps['books'] > = [
   }
 ]
 
-export default function Demo() {
+export default function CosmicHome() {
   return (
     <>
       <style>{FONT_CSS}</style>
